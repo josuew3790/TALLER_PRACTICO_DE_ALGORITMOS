@@ -33,12 +33,11 @@ comparaciones vs búsqueda Lineal Binaria -3 vs lineal: -8.
  
  
 # Diagrama
-Este diagrama representa un algoritmo de búsqueda lineal,el cual recorre un arreglo de datos con el fin de encontrar un valor específico.
+Este diagrama representa un algoritmo de búsqueda lineal,el cual recorre un arreglo de datos con el fin de encontrar un valor específico.no bstante se pueden llegar a presentar errores de sintaxys en la matriz a la hora de ejecutar, pero al momento de organizarlo en las aplicaciones este se puede modificar.
 
 
 <img width="470" height="561" alt="Captura de pantalla 2026-04-24 190419 DIAGRAMA" src="https://github.com/user-attachments/assets/30ec6090-a592-405c-911c-a5e2570b80be" />
 
-El diagrama presenta un error en su ejecución: El error es una "variable sin inicializar: falso".
 
 # Actividad3_ cola fifo
 
@@ -48,43 +47,20 @@ de este proceso se puede entender que cada entrada tiene una probabilidad de apa
 todo complejo proceso si se ingresa una opcion o valor invalido este lanzara un error y se dejara de ejecutar.
 
 # Actividad4_comparativa
+
+**si es verdadero se presentara el siguiente resultado**
+
 <img width="1366" height="768" alt="Captura de pantalla 2026-04-25 005058 com" src="https://github.com/user-attachments/assets/0cc6a362-164e-4f23-bf3e-bd4cea580ec2" />
 
-# Preguntas de Reflexión Final
-# NIVEL1_Comprension
+**si es falso se presentara el siguiente resultado**
 
+<img width="887" height="486" alt="Captura de pantalla 2026-04-25 191940 error" src="https://github.com/user-attachments/assets/1bd36a9b-7407-4812-8ff5-a382bb4ac3ce" />
 
-1.¿Cuál es la diferencia fundamental entre búsqueda lineal y binaria?
+# Declaracion 
 
-su diferencia fundamental es que la búsqueda lineal revisa los elementos uno por uno,hasta encontrar el volor.Encambio la búsqueda binaria 
-es más rápida por que divide el arreglo en mitades,pero solo funciona si los arreglos estan ordenados.
+La mejora se amplifica exponencialmente con datasets más grandes, cuando el algoritmo tiene mas informacion este se vuelve mas complejo pero la informacion es mas amplia, pero se pueden presentar otros errores,recomendacion aplicar la misma estructura para cada nueva indormacion sin modificar los codigos.
 
-2.¿Por qué un vector debe estar ordenado para usar búsqueda binaria?
+# Conclusiones y Aprendizajes
 
-El orden es necesario por que le da "sentido" a las comparaciones y permite dividir el problema en mitades.
-
-3.¿Qué significa FIFO y cómo lo experimentas en tu vida cotidiana?
-
-FIFO es como una fila normal,donde se respeta el orden de llegada.En mi vida cotidiana lo experimento cuando voy a una tienda: la primera 
-persona en llegar es la primera en ser atendida.
-# NIVEL2_Aplicación
-
-
-4.Si tuvieras una base de datos de 1 millón de registros, ¿cuál algoritmo recomendarías? ¿Por qué?
-
-Yo recomendaria búsqueda binaria porque es mucho mas eficiente para grandes cantidades de datos.
-
-5.Diseña un escenario donde una cola FIFO sería inapropiada. ¿Qué estructura usarías?
-
-Un caso donde una cola FIFO, seria inapropiada es en un sistema de atencion de emergencia en un hospital.Si FIFO se usara en este caso,
-se atenderia primero aquien llego primero,pero eso no tendria sentido ya que pueden haber pacientes que lleguen depues con casos mucho
-mas graves.
-
-6.¿Puede fallar la búsqueda binaria en algún caso? Describir.
-
-La búsqueda binaria si puede fallar en algunos casos.
-
-El caso principal es cuando el arreglo no esta ordenado.La busqueda binaria asume que los datos estan en orden para poder decidir si va de una
-mitad u otra.Si no lo estan,puede descartar la parte dode realmente esta el dato y dar un resultado incorrecto.
-
+Segun cada proceso empleado y ejecutado cada variable y estructura tiene sus pros y sus contras, cada una debe aplicarse para casos concrentos, la busqueda lineal es perfecta para infomacion ordenada pero la binaria es mejor para informacion mucho mas amplia, ademas, si empleamos los esquemas de flowgorithm podemos tener una previa de como se veria nuestro algoritmos antes de estructurarlo en pseint u otros programas, entender que cada proceso y cada formula se puede utilizar para diferentes operaciones pero mezclarlas puede ser contraproducente pues cada una consta de una funcion concreta, entender esta parte es fundamental pues entre cada mezcla de codigos resulta en un proceso y dicho proceso cumple con una funcion segun el proposito.
 
